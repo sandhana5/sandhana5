@@ -1,6 +1,6 @@
 # Hi, I'm Sandhana 👋
 
-AI & ML Undergraduate passionate about technology, machine learning, and continuous learning.
+AI & ML graduate passionate about technology, machine learning, and continuous learning.
 
 ## Skills
 - Python
